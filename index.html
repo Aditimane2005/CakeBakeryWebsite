@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Animated Cake Bakery</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Updated Navbar -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-gradient sticky-top shadow-sm py-3">
+    <div class="container">
+
+      <!-- Brand with logo -->
+      <a class="navbar-brand d-flex align-items-center fw-bold fs-4" href="#">
+        <img src="./images/logo.png" alt="Cake Bakery Logo" width="40" height="40" class="me-2 rounded-circle shadow-sm" />
+        Cake Bakery
+      </a>
+
+      <!-- Mobile toggle button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav links and icons -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center gap-3">
+
+          <!-- Nav items -->
+          <li class="nav-item">
+            <a class="nav-link" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#products">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#gallery">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+
+          <!-- Icon buttons -->
+          <li class="nav-item d-flex gap-3 align-items-center ms-lg-4">
+            <a href="#" class="nav-icon" data-bs-toggle="tooltip" data-bs-placement="bottom" title="User Profile">
+              <img src="./images/user.png" alt="User" width="24" height="24" />
+            </a>
+            <a href="#" class="nav-icon" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Favorites">
+              <img src="./images/heart.png" alt="Favorites" width="24" height="24" />
+            </a>
+            <a href="#" class="nav-icon position-relative" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Cart">
+              <img src="./images/add.png" alt="Cart" width="28" height="28" />
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                3
+                <span class="visually-hidden">items in cart</span>
+              </span>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+
+<!--home section-->
+<section class="home" id="home">
+  <div class="content">
+    <h1>Welcome to Cake Bakery</h1>
+    <h3>Delicious
+    </h3>
+    <h2>Category <span class="changecontent"></span></h2>
+    <p>Delicious moments baked fresh just for you</p>
+    <button class="btn-custom">Order Now</button>
+  </div>
+  
+</section>
+
+<!-- Video Section -->
+<section class="video-section text-center py-5">
+  <h2 class="section-title styled-title">Inside Our Bakery</h2>
+  <div class="container d-flex justify-content-center">
+    <div class="video-wrapper shadow-lg rounded">
+      <video autoplay muted loop playsinline class="rounded">
+        <source src="./images/cakevideo.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Product Cards -->
+<section id="products" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">Our Cakes</h2>
+    <div class="row justify-content-center">
+
+      <!-- Product Card Template -->
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="./images/cake1.png" alt="Strawberry Cake" class="img-fluid">
+            <div class="card-overlay">
+              <button class="btn-overlay">Order Now</button>
+            </div>
+          </div>
+          <div class="product-text">
+            <h5 class="product-name">Strawberry Cake</h5>
+            <div class="text-warning">★★★★★</div>
+            <div class="fw-semibold text-dark">$499</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Repeat Cards with only content updated -->
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="./images/cake7.jpg" alt="Chocolate Cake" class="img-fluid">
+            <div class="card-overlay">
+              <button class="btn-overlay">Order Now</button>
+            </div>
+          </div>
+          <div class="product-text">
+            <h5 class="product-name">Chocolate Cake</h5>
+            <div class="text-warning">★★★★☆</div>
+            <div class="fw-semibold text-dark">$670</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="./images/cake2.png" alt="Confetti Cake" class="img-fluid">
+            <div class="card-overlay">
+              <button class="btn-overlay">Order Now</button>
+            </div>
+          </div>
+          <div class="product-text">
+            <h5 class="product-name">Confetti Cake</h5>
+            <div class="text-warning">★★★★☆</div>
+            <div class="fw-semibold text-dark">$499</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="./images/cake4.jpg" alt="Red Velvet Slice" class="img-fluid">
+            <div class="card-overlay">
+              <button class="btn-overlay">Order Now</button>
+            </div>
+          </div>
+          <div class="product-text">
+            <h5 class="product-name">Red Velvet Slice</h5>
+            <div class="text-warning">★★★★☆</div>
+            <div class="fw-semibold text-dark">$299</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="./images/cake12.jpg" alt="Vanilla Cake" class="img-fluid">
+            <div class="card-overlay">
+              <button class="btn-overlay">Order Now</button>
+            </div>
+          </div>
+          <div class="product-text">
+            <h5 class="product-name">Vanilla Cake</h5>
+            <div class="text-warning">★★★★☆</div>
+            <div class="fw-semibold text-dark">$847</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="./images/cake9.jpg" alt="Chocolate Cake" class="img-fluid">
+            <div class="card-overlay">
+              <button class="btn-overlay">Order Now</button>
+            </div>
+          </div>
+          <div class="product-text">
+            <h5 class="product-name">Chocolate Cake</h5>
+            <div class="text-warning">★★★★☆</div>
+            <div class="fw-semibold text-dark">$852</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="./images/cake10.jpg" alt="Sponge Cake" class="img-fluid">
+            <div class="card-overlay">
+              <button class="btn-overlay">Order Now</button>
+            </div>
+          </div>
+          <div class="product-text">
+            <h5 class="product-name">Sponge Cake</h5>
+            <div class="text-warning">★★★★☆</div>
+            <div class="fw-semibold text-dark">$549</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6 mb-4">
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="./images/cake11.jpg" alt="Black Forest Cake" class="img-fluid">
+            <div class="card-overlay">
+              <button class="btn-overlay">Order Now</button>
+            </div>
+          </div>
+          <div class="product-text">
+            <h5 class="product-name">Black Forest Cake</h5>
+            <div class="text-warning">★★★★☆</div>
+            <div class="fw-semibold text-dark">$300</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Image Slider / Gallery -->
+<!-- Gallery Section -->
+<section id="gallery">
+  <h2 class="section-title text-center">Our Gallery</h2>
+  <div class="container">
+    <div id="cakeCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#cakeCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#cakeCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#cakeCarousel" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#cakeCarousel" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#cakeCarousel" data-bs-slide-to="4"></button>
+        <button type="button" data-bs-target="#cakeCarousel" data-bs-slide-to="5"></button>
+      </div>
+
+      <!-- Carousel Images -->
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-title="Vanilla Delight">
+          <img src="./images/o1.png" class="d-block w-100 rounded" alt="Vanilla Delight">
+        </div>
+        <div class="carousel-item" data-title="Chocolate Fantasy">
+          <img src="./images/o2.png" class="d-block w-100 rounded" alt="Chocolate Fantasy">
+        </div>
+        <div class="carousel-item" data-title="Strawberry Swirl">
+          <img src="./images/o3.png" class="d-block w-100 rounded" alt="Strawberry Swirl">
+        </div>
+        <div class="carousel-item" data-title="Birthday Special">
+          <img src="./images/cake8.jpg" class="d-block w-100 rounded" alt="Birthday Special">
+        </div>
+        <div class="carousel-item" data-title="Rainbow Surprise">
+          <img src="./images/cake5.jpg" class="d-block w-100 rounded" alt="Rainbow Surprise">
+        </div>
+        <div class="carousel-item" data-title="Black Forest">
+          <img src="./images/cake6.jpg" class="d-block w-100 rounded" alt="Black Forest">
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#cakeCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#cakeCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Include Boxicons (place in <head> of your HTML) -->
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+<!-- About Section -->
+<section id="about" class="about-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Left: Image -->
+      <div class="col-md-6 text-center mb-4 mb-md-0">
+        <img src="./images/about.png" alt="Our Bakery Team" class="about-image rounded shadow">
+      </div>
+
+      <!-- Right: Text Content -->
+      <div class="col-md-6">
+        <h2 class="section-title">About Sweet Delights</h2>
+        <p>
+          At <strong>Sweet Delights Cake Shop</strong>, every cake we make tells a story.
+          From your first taste to the final crumb, our mission is to craft unforgettable
+          moments with flavors that dance on your palate.
+        </p>
+        <ul class="about-features list-unstyled">
+          <li><i class='bx bx-check-circle'></i> Hand‑picked, premium ingredients</li>
+          <li><i class='bx bx-check-circle'></i> Custom designs to match your vision</li>
+          <li><i class='bx bx-check-circle'></i> Fast, friendly delivery & setup</li>
+        </ul>
+       <!-- <a href="#contact" class="btn-custom mt-3 d-inline-block">Get in Touch</a-->
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section d-flex align-items-center">
+  <div class="container">
+    <div class="row justify-content-center text-center">
+      <div class="container d-flex justify-content-center"></div>
+      <div class="col-lg-10">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="text-muted mb-5">
+          We'd love to hear from you! Whether it's a question about cakes, prices, or special orders — we're here to help!
+        </p>
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <form class="contact-form p-4 shadow-lg rounded bg-white">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <input type="text" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="col-md-12">
+              <input type="tel" class="form-control" placeholder="Phone Number" required>
+            </div>
+            <div class="col-md-12">
+              <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <div class="col-12 text-center">
+              <button type="submit" class="btn-custom mt-3">Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer-section text-white">
+  <div class="container py-5">
+    <div class="row justify-content-between align-items-start">
+
+      <!-- Brand Info -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-brand">🍰 Cake Bakery</h4>
+        <p>Crafting sweet moments with every slice. Freshly baked happiness!</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#home">🏠 Home</a></li>
+          <li><a href="#products">🧁 Products</a></li>
+          <li><a href="#gallery">📷 Gallery</a></li>
+          <li><a href="#about">📖 About</a></li>
+          <li><a href="#contact">📬 Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Icons -->
+      <div class="col-md-4 mb-4">
+        <h5 class="mb-3">Follow Us</h5>
+        <div class="d-flex gap-3">
+          <a href="#"><i class='bx bxl-facebook'></i></a>
+          <a href="#"><i class='bx bxl-instagram'></i></a>
+          <a href="#"><i class='bx bxl-twitter'></i></a>
+          <a href="#"><i class='bx bxl-whatsapp'></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider" />
+    <div class="text-center small">&copy; 2025 Cake Bakery. All rights reserved.</div>
+  </div>
+</footer>
+<!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
